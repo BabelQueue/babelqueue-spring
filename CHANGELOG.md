@@ -9,6 +9,11 @@ The envelope wire format is versioned separately by `meta.schema_version`
 
 ## [Unreleased]
 
+### Changed
+
+- Vendored conformance suite bumped 1.6.0 to 1.13.0 (CI pin included); the runner is unchanged and passes against it.
+  Test-only change, no release needed.
+
 ## [1.1.1] - 2026-10-10
 
 ### Changed
