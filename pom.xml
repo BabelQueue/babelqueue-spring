@@ -6,15 +6,11 @@
 
     <groupId>com.babelqueue</groupId>
     <artifactId>babelqueue-spring</artifactId>
-    <version>1.1.1</version>
+    <version>1.1.2</version>
     <packaging>jar</packaging>
 
     <name>BabelQueue Spring</name>
-    <description>
-        Spring Boot adapter for BabelQueue — a Spring AMQP MessageConverter, an
-        ergonomic publisher and auto-configuration so Spring services produce and
-        consume the canonical BabelQueue wire envelope over RabbitMQ.
-    </description>
+    <description>BabelQueue: cross-language queue jobs over one strict, versioned JSON envelope, no PHP serialize() — Spring Boot adapter: a Spring AMQP MessageConverter, publisher and auto-configuration.</description>
     <url>https://babelqueue.com</url>
     <inceptionYear>2026</inceptionYear>
 
