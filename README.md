@@ -4,6 +4,8 @@
 [![Maven Central](https://img.shields.io/maven-central/v/com.babelqueue/babelqueue-spring.svg)](https://central.sonatype.com/artifact/com.babelqueue/babelqueue-spring)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+BabelQueue is an open-source, broker-agnostic message standard and SDK family that lets PHP (Laravel, Symfony), Python, Go, Node.js, Java and .NET services, plus Rust in a 0.x preview, exchange queue jobs over one strict, versioned JSON envelope on brokers you already run, such as Redis, RabbitMQ or Kafka, with no PHP `serialize()` on the wire. Documentation: [babelqueue.com](https://babelqueue.com).
+
 > **Polyglot Queues, Simplified.** A Spring Boot adapter that makes your Spring
 > services produce and consume the canonical BabelQueue message envelope over
 > RabbitMQ — so they exchange messages with Laravel, Symfony, Python, Go, Node and
@@ -22,14 +24,14 @@ Maven:
 <dependency>
     <groupId>com.babelqueue</groupId>
     <artifactId>babelqueue-spring</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.2</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("com.babelqueue:babelqueue-spring:1.0.0")
+implementation("com.babelqueue:babelqueue-spring:1.1.2")
 ```
 
 Bring your own Spring AMQP (the adapter targets **Spring Boot 3**, Java **17+**):
